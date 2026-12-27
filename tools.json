@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Blended cost per 1M tokens",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Small share (%)",
+    "default": 70.0
+   },
+   {
+    "label": "Small price (\u20ac)",
+    "default": 0.4
+   },
+   {
+    "label": "Big price (\u20ac)",
+    "default": 6.0
+   }
+  ],
+  "expr": "(a/100)*b+(1-a/100)*c"
+ },
+ {
+  "name": "Monthly routing saving",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Tokens per month (millions)",
+    "default": 900.0
+   },
+   {
+    "label": "Saving per 1M (\u20ac)",
+    "default": 3.2
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Escalation rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Escalated calls",
+    "default": 120.0
+   },
+   {
+    "label": "Total calls",
+    "default": 2000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average latency",
+  "unit": "ms",
+  "fields": [
+   {
+    "label": "Small latency (ms)",
+    "default": 600.0
+   },
+   {
+    "label": "Small share (%)",
+    "default": 70.0
+   },
+   {
+    "label": "Big latency (ms)",
+    "default": 2400.0
+   }
+  ],
+  "expr": "(b/100)*a+(1-b/100)*c"
+ },
+ {
+  "name": "Quality retained",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Routed score",
+    "default": 91.0
+   },
+   {
+    "label": "All-big score",
+    "default": 94.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Budget runway",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Budget (\u20ac)",
+    "default": 500.0
+   },
+   {
+    "label": "Daily spend (\u20ac)",
+    "default": 38.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Calls fitting budget",
+  "unit": "calls",
+  "fields": [
+   {
+    "label": "Budget (\u20ac)",
+    "default": 100.0
+   },
+   {
+    "label": "Cost per call (\u20ac)",
+    "default": 0.008
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Cache saving share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Cached calls",
+    "default": 350.0
+   },
+   {
+    "label": "Total calls",
+    "default": 2000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Fallback headroom",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Primary uptime (%)",
+    "default": 99.5
+   },
+   {
+    "label": "Allowed downtime (%)",
+    "default": 1.0
+   }
+  ],
+  "expr": "b-(100-a)"
+ },
+ {
+  "name": "Cost per successful task",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Spend (\u20ac)",
+    "default": 120.0
+   },
+   {
+    "label": "Successful tasks",
+    "default": 940.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Small-model share target",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Easy tasks",
+    "default": 1400.0
+   },
+   {
+    "label": "Total tasks",
+    "default": 2000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Router overhead share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Router ms",
+    "default": 12.0
+   },
+   {
+    "label": "Total ms",
+    "default": 900.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
